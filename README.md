@@ -6,7 +6,7 @@
 
 A development and testing repository with a minimal Node.js server for sandbox environment validation.
 
-![BMW M3 E30](assets/BMW_M3_E30_FINAL_BUTT.png)
+![BMW M3 E30](img/BMW_M3_E30_FINAL_BUTT.png)
 
 ## Getting Started
 
@@ -33,7 +33,8 @@ The server will start at `http://localhost:3000`.
 ```
 dev-test-repo/
 ├── assets/
-│   ├── banner.svg                  # Repository banner image
+│   └── banner.svg                  # Repository banner image
+├── img/
 │   └── BMW_M3_E30_FINAL_BUTT.png  # BMW M3 E30 image
 ├── server.js            # Development server
 ├── package.json         # Project configuration
